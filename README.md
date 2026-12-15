@@ -18,4 +18,4 @@ A local news, events and deals website for Sibu, Sarawak, built from my Figma de
 HTML, CSS and vanilla JavaScript (hash router, localStorage). No build step.
 
 ## Note
-Portfolio project designed and built by Jane Ho Jing Ying. Businesses, posts and comments are sample content, and the pictures are drawn SVG illustrations.
+**Showcase only.** This is not the actual website delivered to the client, which stays private under the client's privacy policy. It is a portfolio version rebuilt from my Figma design by Jane Ho Jing Ying. Businesses, posts and comments are sample content, and the pictures are drawn SVG illustrations.
